@@ -1,5 +1,6 @@
 ---
 title: "Multiple Authors"
+featureimage: "images/v3/multiple-authors.png"
 weight: 8
 draft: false
 description: "Configure multiple authors for your articles."
@@ -16,7 +17,7 @@ showAuthorsBadges : false
 
 Some websites have more than one author contributing with content and therefore require more than a single default author across the entire website. For those use-cases, Blowfish allows users to extend the list of authors using the multiple authors feature. 
 
-To keep everything backwards compatible, this feature only allows the definition of extra authors and does not change in any way the previous author functionality which is used via config files.
+To keep everything backwards compatible, this feature only allows the definition of extra authors and does not change in any way the previous author functionality which is used via config files.  
 
 
 ## Create Authors
@@ -33,14 +34,14 @@ _Note: the key in the social object will be used to fetch one of the theme’s i
     "image" : "img/nuno_avatar.jpg",
     "bio": "Theme Creator",
     "social": [
+        { "link": "https://n9o.xyz" },
+        { "email": "mailto:nuno@n9o.xyz" },
         { "linkedin": "https://linkedin.com/in/nunocoracao" },
-        { "twitter": "https://twitter.com/nunocoracao" },
-        { "instagram": "https://instagram.com/nunocoracao" },
-        { "medium": "https://medium.com/@nunocoracao" },
+        { "x-twitter": "https://twitter.com/nunocoracao" },
+        { "bluesky": "https://bsky.app/profile/nuno.bsky.social" },
         { "github": "https://github.com/nunocoracao" },
-        { "goodreads": "http://goodreads.com/nunocoracao" },
-        { "keybase": "https://keybase.io/nunocoracao" },
-        { "reddit": "https://reddit.com/user/nunoheart" }
+        { "instagram": "https://instagram.com/nunocoracao" },
+        { "goodreads": "http://goodreads.com/nunocoracao" }
     ]
 }
 ```
